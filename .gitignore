@@ -1,0 +1,7 @@
+.env
+output/
+*.csv
+*.xlsx
+*.png
+*.jpg
+node_modules/
